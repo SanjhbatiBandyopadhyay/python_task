@@ -1,11 +1,20 @@
 # Ignore virtual environment
 .venv/
+clean_env/
+new_env/
 
 # Ignore Jupyter checkpoints
 .ipynb_checkpoints/
+Untitled*.ipynb
 
 # Ignore Python cache files
 __pycache__/
+*.pyc
 
-# Ignore unrelated task files
+# Ignore VS Code and system files
+.vscode/
+.DS_Store
+
+# Ignore temporary task and test files
 task_*.py
+test_*.py
